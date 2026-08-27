@@ -41,7 +41,7 @@ describe('CardsService', () => {
     };
 
     it('throws NotFoundException if some cards do not belong to the board', async () => {
-      prisma.card.count.mockResolvedValue(1); // очікували 2, отримали 1
+      prisma.card.count.mockResolvedValue(1);
 
       await expect(service.reorder(boardId, dto)).rejects.toThrow(NotFoundException);
       expect(prisma.$transaction).not.toHaveBeenCalled();
