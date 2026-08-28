@@ -2,6 +2,13 @@ Task Management Boards
 
 Kanban-дошка. Будь-хто може анонімно створити борд, поділитись ним за ID і керувати картками у трьох фіксованих колонках — To Do, In Progress, Done — з підтримкою drag-and-drop.
 
+Демо
+
+Frontend: https://kanban-frontend-pied.vercel.app/
+Backend: https://kanban-backend-jzx8.onrender.com
+
+Бекенд розміщений на безкоштовному тарифі Render і довго завантажується після 15 хвилин без запитів. Перший запит після паузи може оброблятись до 30-50 секунд, поки сервіс піднімається. Фронтенд задеплоєний на Vercel.
+
 Стек
 
 Frontend: Next.js (App Router), TypeScript, Zustand, Tailwind CSS, @hello-pangea/dnd
